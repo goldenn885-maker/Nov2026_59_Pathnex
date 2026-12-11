@@ -1,11 +1,11 @@
 # What I did today
-# an hour - Revised docker
+# an hour - Revised aws and argocd
 # 1.30 mins coding
 # 1 hours English speaking/watching movies
 # 2 hours - 1 set question
 
 ## Tomorrow's Task
-# Kubernetes
+#  Ansible and datadog
 # 1 hour coding
 # 1 hour English reading
 # 1 hour Quesion Paper
